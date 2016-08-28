@@ -101,9 +101,6 @@ All solutions and comments to the code are mine, so they can be not the best or 
 1. Use Comments to Clarify Code Complete
 
 ### jQuery
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 1. Learn how Script Tags and Document Ready Work Complete
 1. Target HTML Elements with Selectors Using jQuery Complete
 1. Target Elements by Class Using jQuery Complete
@@ -171,103 +168,103 @@ All solutions and comments to the code are mine, so they can be not the best or 
 1. Modify Array Data With Indexes Complete
 1. Access Multi-Dimensional Arrays With Indexes Complete
 1. Manipulate Arrays With push() Complete
-Manipulate Arrays With pop() Complete
-Manipulate Arrays With shift() Complete
-Manipulate Arrays With unshift() Complete
-Shopping List Complete
-Write Reusable JavaScript with Functions Complete
-Passing Values to Functions with Arguments Complete
-Global Scope and Functions Complete
-Local Scope and Functions Complete
-Global vs. Local Scope in Functions Complete
-Return a Value from a Function with Return Complete
-Assignment with a Returned Value Complete
-Stand in Line Complete
-Understanding Boolean Values Complete
-Use Conditional Logic with If Statements Complete
-Comparison with the Equality Operator Complete
-Comparison with the Strict Equality Operator Complete
-Comparison with the Inequality Operator Complete
-Comparison with the Strict Inequality Operator Complete
-Comparison with the Greater Than Operator Complete
-Comparison with the Greater Than Or Equal To Operator Complete
-Comparison with the Less Than Operator Complete
-Comparison with the Less Than Or Equal To Operator Complete
-Comparisons with the Logical And Operator Complete
-Comparisons with the Logical Or Operator Complete
-Introducing Else Statements Complete
-Introducing Else If Statements Complete
-Logical Order in If Else Statements Complete
-Chaining If Else Statements Complete
-Golf Code Complete
-Selecting from many options with Switch Statements Complete
-Adding a default option in Switch statements Complete
-Multiple Identical Options in Switch Statements Complete
-Replacing If Else Chains with Switch Complete
-Returning Boolean Values from Functions Complete
-Return Early Pattern for Functions Complete
-Counting Cards Complete
-Build JavaScript Objects Complete
-Accessing Objects Properties with the Dot Operator Complete
-Accessing Objects Properties with Bracket Notation Complete
-Accessing Objects Properties with Variables Complete
-Updating Object Properties Complete
-Add New Properties to a JavaScript Object Complete
-Delete Properties from a JavaScript Object Complete
-Using Objects for Lookups Complete
-Testing Objects for Properties Complete
-Manipulating Complex Objects Complete
-Accessing Nested Objects Complete
-Accessing Nested Arrays Complete
-Record Collection Complete
-Iterate with JavaScript For Loops Complete
-Iterate Odd Numbers With a For Loop Complete
-Count Backwards With a For Loop Complete
-Iterate Through an Array with a For Loop Complete
-Nesting For Loops Complete
-Iterate with JavaScript While Loops Complete
-Profile Lookup Complete
-Generate Random Fractions with JavaScript Complete
-Generate Random Whole Numbers with JavaScript Complete
-Generate Random Whole Numbers within a Range Complete
-Sift through Text with Regular Expressions Complete
-Find Numbers with Regular Expressions Complete
-Find Whitespace with Regular Expressions Complete
-Invert Regular Expression Matches with JavaScript Complete
+1. Manipulate Arrays With pop() Complete
+1. Manipulate Arrays With shift() Complete
+1. Manipulate Arrays With unshift() Complete
+1. Shopping List Complete
+1. Write Reusable JavaScript with Functions Complete
+1. Passing Values to Functions with Arguments Complete
+1. Global Scope and Functions Complete
+1. Local Scope and Functions Complete
+1. Global vs. Local Scope in Functions Complete
+1. Return a Value from a Function with Return Complete
+1. Assignment with a Returned Value Complete
+1. Stand in Line Complete
+1. Understanding Boolean Values Complete
+1. Use Conditional Logic with If Statements Complete
+1. Comparison with the Equality Operator Complete
+1. Comparison with the Strict Equality Operator Complete
+1. Comparison with the Inequality Operator Complete
+1. Comparison with the Strict Inequality Operator Complete
+1. Comparison with the Greater Than Operator Complete
+1. Comparison with the Greater Than Or Equal To Operator Complete
+1. Comparison with the Less Than Operator Complete
+1. Comparison with the Less Than Or Equal To Operator Complete
+1. Comparisons with the Logical And Operator Complete
+1. Comparisons with the Logical Or Operator Complete
+1. Introducing Else Statements Complete
+1. Introducing Else If Statements Complete
+1. Logical Order in If Else Statements Complete
+1. Chaining If Else Statements Complete
+1. Golf Code Complete
+1. Selecting from many options with Switch Statements Complete
+1. Adding a default option in Switch statements Complete
+1. Multiple Identical Options in Switch Statements Complete
+1. Replacing If Else Chains with Switch Complete
+1. Returning Boolean Values from Functions Complete
+1. Return Early Pattern for Functions Complete
+1. Counting Cards Complete
+1. Build JavaScript Objects Complete
+1. Accessing Objects Properties with the Dot Operator Complete
+1. Accessing Objects Properties with Bracket Notation Complete
+1. Accessing Objects Properties with Variables Complete
+1. Updating Object Properties Complete
+1. Add New Properties to a JavaScript Object Complete
+1. Delete Properties from a JavaScript Object Complete
+1. Using Objects for Lookups Complete
+1. Testing Objects for Properties Complete
+1. Manipulating Complex Objects Complete
+1. Accessing Nested Objects Complete
+1. Accessing Nested Arrays Complete
+1. Record Collection Complete
+1. Iterate with JavaScript For Loops Complete
+1. Iterate Odd Numbers With a For Loop Complete
+1. Count Backwards With a For Loop Complete
+1. Iterate Through an Array with a For Loop Complete
+1. Nesting For Loops Complete
+1. Iterate with JavaScript While Loops Complete
+1. Profile Lookup Complete
+1. Generate Random Fractions with JavaScript Complete
+1. Generate Random Whole Numbers with JavaScript Complete
+1. Generate Random Whole Numbers within a Range Complete
+1. Sift through Text with Regular Expressions Complete
+1. Find Numbers with Regular Expressions Complete
+1. Find Whitespace with Regular Expressions Complete
+1. Invert Regular Expression Matches with JavaScript Complete
 
 ### Object Oriented and Functional Programming
-Declare JavaScript Objects as Variables
-Construct JavaScript Objects with Functions
-Make Instances of Objects with a Constructor Function
-Make Unique Objects by Passing Parameters to our Constructor
-Make Object Properties Private
-Iterate over Arrays with .map
-Condense arrays with .reduce
-Filter Arrays with .filter
-Sort Arrays with .sort
-Reverse Arrays with .reverse
-Concatenate Arrays with .concat
-Split Strings with .split
-Join Strings with .join
+1. Declare JavaScript Objects as Variables
+1. Construct JavaScript Objects with Functions
+1. Make Instances of Objects with a Constructor Function
+1. Make Unique Objects by Passing Parameters to our Constructor
+1. Make Object Properties Private
+1. Iterate over Arrays with .map
+1. Condense arrays with .reduce
+1. Filter Arrays with .filter
+1. Sort Arrays with .sort
+1. Reverse Arrays with .reverse
+1. Concatenate Arrays with .concat
+1. Split Strings with .split
+1. Join Strings with .join
 
 ### Basic Algorithm Scripting
-Get Set for our Algorithm Challenges
-Reverse a String
-Factorialize a Number
-Check for Palindromes
-Find the Longest Word in a String
-Title Case a Sentence
-Return Largest Numbers in Arrays
-Confirm the Ending
-Repeat a string repeat a string
-Truncate a string
-Chunky Monkey
-Slasher Flick
-Mutations
-Falsy Bouncer
-Seek and Destroy
-Where do I belong
-Caesars Cipher
+1. Get Set for our Algorithm Challenges
+1. Reverse a String
+1. Factorialize a Number
+1. Check for Palindromes
+1. Find the Longest Word in a String
+1. Title Case a Sentence
+1. Return Largest Numbers in Arrays
+1. Confirm the Ending
+1. Repeat a string repeat a string
+1. Truncate a string
+1. Chunky Monkey
+1. Slasher Flick
+1. Mutations
+1. Falsy Bouncer
+1. Seek and Destroy
+1. Where do I belong
+1. Caesars Cipher
 
 ### JSON APIs and Ajax
 Trigger Click Events with jQuery
@@ -309,7 +306,7 @@ Everything Be True
 Arguments Optional
 
 ### Advanced Algorithm Scripting
-Validate US Telephone Numbers
+Validate US Telephone Number
 Symmetric Difference
 Exact Change
 Inventory Update
@@ -327,250 +324,3 @@ Build a Simon Game
 
 ### Claim Your Front End Development Certificate
 Claim Your Front End Development Certificate
-=======
->>>>>>> adding-contents
-1. Learn how Script Tags and Document Ready Work Complete   *
-1. Target HTML Elements with Selectors Using jQuery Complete   *
-1. Target Elements by Class Using jQuery Complete   *
-1. Target Elements by ID Using jQuery Complete   *
-1. Delete your jQuery Functions Complete   *
-1. Target the same element with multiple jQuery Selectors Complete   *
-1. Remove Classes from an element with jQuery Complete   *
-1. Change the CSS of an Element Using jQuery Complete   *
-1. Disable an Element Using jQuery Complete   *
-1. Change Text Inside an Element Using jQuery Complete   *
-1. Remove an Element Using jQuery Complete   *
-1. Use appendTo to Move Elements with jQuery Complete   *
-1. Clone an Element Using jQuery Complete   *
-1. Target the Parent of an Element Using jQuery Complete   *
-1. Target the Children of an Element Using jQuery Complete   *
-1. Target a Specific Child of an Element Using jQuery Complete   *
-1. Target Even Numbered Elements Using jQuery Complete   *
-1. Use jQuery to Modify the Entire Page Complete   *
-<<<<<<< HEAD
-=======
-1. Learn how Script Tags and Document Ready Work Complete
-1. Target HTML Elements with Selectors Using jQuery Complete
-1. Target Elements by Class Using jQuery Complete
-1. Target Elements by ID Using jQuery Complete
-1. Delete your jQuery Functions Complete
-1. Target the same element with multiple jQuery Selectors Complete
-1. Remove Classes from an element with jQuery Complete
-1. Change the CSS of an Element Using jQuery Complete
-1. Disable an Element Using jQuery Complete
-1. Change Text Inside an Element Using jQuery Complete
-1. Remove an Element Using jQuery Complete
-1. Use appendTo to Move Elements with jQuery Complete
-1. Clone an Element Using jQuery Complete
-1. Target the Parent of an Element Using jQuery Complete
-1. Target the Children of an Element Using jQuery Complete
-1. Target a Specific Child of an Element Using jQuery Complete
-1. Target Even Numbered Elements Using jQuery Complete
-1. Use jQuery to Modify the Entire Page Complete
-
-### Basic Front End Development Projects
-1. Get Set for our Front End Development Projects Complete
-1. Build a Tribute Page Complete
-1. Build a Personal Portfolio Webpage
-### Basic JavaScript
-
-Comment your JavaScript Code Complete
-Declare JavaScript Variables Complete
-Storing Values with the Assignment Operator Complete
-Initializing Variables with the Assignment Operator Complete
-Understanding Uninitialized Variables Complete
-Understanding Case Sensitivity in Variables Complete
-Add Two Numbers with JavaScript Complete
-Subtract One Number from Another with JavaScript Complete
-Multiply Two Numbers with JavaScript Complete
-Divide One Number by Another with JavaScript Complete
-Increment a Number with JavaScript Complete
-Decrement a Number with JavaScript Complete
-Create Decimal Numbers with JavaScript Complete
-Multiply Two Decimals with JavaScript Complete
-Divide one Decimal by Another with JavaScript Complete
-Finding a Remainder in JavaScript Complete
-Compound Assignment With Augmented Addition Complete
-Compound Assignment With Augmented Subtraction Complete
-Compound Assignment With Augmented Multiplication Complete
-Compound Assignment With Augmented Division Complete
-Convert Celsius to Fahrenheit Complete
-Declare String Variables Complete
-Escaping Literal Quotes in Strings Complete
-Quoting Strings with Single Quotes Complete
-Escape Sequences in Strings Complete
-Concatenating Strings with Plus Operator Complete
-Concatenating Strings with the Plus Equals Operator Complete
-Constructing Strings with Variables Complete
-Appending Variables to Strings Complete
-Find the Length of a String Complete
-Use Bracket Notation to Find the First Character in a String Complete
-Understand String Immutability Complete
-Use Bracket Notation to Find the Nth Character in a String Complete
-Use Bracket Notation to Find the Last Character in a String Complete
-Use Bracket Notation to Find the Nth-to-Last Character in a String Complete
-Word Blanks Complete
-Store Multiple Values in one Variable using JavaScript Arrays Complete
-Nest one Array within Another Array Complete
-Access Array Data with Indexes Complete
-Modify Array Data With Indexes Complete
-Access Multi-Dimensional Arrays With Indexes Complete
-Manipulate Arrays With push() Complete
-Manipulate Arrays With pop() Complete
-Manipulate Arrays With shift() Complete
-Manipulate Arrays With unshift() Complete
-Shopping List Complete
-Write Reusable JavaScript with Functions Complete
-Passing Values to Functions with Arguments Complete
-Global Scope and Functions Complete
-Local Scope and Functions Complete
-Global vs. Local Scope in Functions Complete
-Return a Value from a Function with Return Complete
-Assignment with a Returned Value Complete
-Stand in Line Complete
-Understanding Boolean Values Complete
-Use Conditional Logic with If Statements Complete
-Comparison with the Equality Operator Complete
-Comparison with the Strict Equality Operator Complete
-Comparison with the Inequality Operator Complete
-Comparison with the Strict Inequality Operator Complete
-Comparison with the Greater Than Operator Complete
-Comparison with the Greater Than Or Equal To Operator Complete
-Comparison with the Less Than Operator Complete
-Comparison with the Less Than Or Equal To Operator Complete
-Comparisons with the Logical And Operator Complete
-Comparisons with the Logical Or Operator Complete
-Introducing Else Statements Complete
-Introducing Else If Statements Complete
-Logical Order in If Else Statements Complete
-Chaining If Else Statements Complete
-Golf Code Complete
-Selecting from many options with Switch Statements Complete
-Adding a default option in Switch statements Complete
-Multiple Identical Options in Switch Statements Complete
-Replacing If Else Chains with Switch Complete
-Returning Boolean Values from Functions Complete
-Return Early Pattern for Functions Complete
-Counting Cards Complete
-Build JavaScript Objects Complete
-Accessing Objects Properties with the Dot Operator Complete
-Accessing Objects Properties with Bracket Notation Complete
-Accessing Objects Properties with Variables Complete
-Updating Object Properties Complete
-Add New Properties to a JavaScript Object Complete
-Delete Properties from a JavaScript Object Complete
-Using Objects for Lookups Complete
-Testing Objects for Properties Complete
-Manipulating Complex Objects Complete
-Accessing Nested Objects Complete
-Accessing Nested Arrays Complete
-Record Collection Complete
-Iterate with JavaScript For Loops Complete
-Iterate Odd Numbers With a For Loop Complete
-Count Backwards With a For Loop Complete
-Iterate Through an Array with a For Loop Complete
-Nesting For Loops Complete
-Iterate with JavaScript While Loops Complete
-Profile Lookup Complete
-Generate Random Fractions with JavaScript Complete
-Generate Random Whole Numbers with JavaScript Complete
-Generate Random Whole Numbers within a Range Complete
-Sift through Text with Regular Expressions Complete
-Find Numbers with Regular Expressions Complete
-Find Whitespace with Regular Expressions Complete
-Invert Regular Expression Matches with JavaScript Complete
-
-### Object Oriented and Functional Programming
-Declare JavaScript Objects as Variables
-Construct JavaScript Objects with Functions
-Make Instances of Objects with a Constructor Function
-Make Unique Objects by Passing Parameters to our Constructor
-Make Object Properties Private
-Iterate over Arrays with .map
-Condense arrays with .reduce
-Filter Arrays with .filter
-Sort Arrays with .sort
-Reverse Arrays with .reverse
-Concatenate Arrays with .concat
-Split Strings with .split
-Join Strings with .join
-
-### Basic Algorithm Scripting
-Get Set for our Algorithm Challenges
-Reverse a String
-Factorialize a Number
-Check for Palindromes
-Find the Longest Word in a String
-Title Case a Sentence
-Return Largest Numbers in Arrays
-Confirm the Ending
-Repeat a string repeat a string
-Truncate a string
-Chunky Monkey
-Slasher Flick
-Mutations
-Falsy Bouncer
-Seek and Destroy
-Where do I belong
-Caesars Cipher
-
-### JSON APIs and Ajax
-Trigger Click Events with jQuery
-Change Text with Click Events
-Get JSON with the jQuery getJSON Method
-Convert JSON Data to HTML
-Render Images from Data Sources
-Prefilter JSON
-Get Geo-location Data
-Get Geo-location Data
-
-### Intermediate Front End Development Projects
-Build a Random Quote Machine
-Show the Local Weather
-Build a Wikipedia Viewer
-Use the Twitch.tv JSON API
-
-### Intermediate Algorithm Scripting
-Sum All Numbers in a Range
-Diff Two Arrays
-Roman Numeral Converter
-Wherefore art thou
-Search and Replace
-Pig Latin
-DNA Pairing
-Missing letters
-Boo who
-Sorted Union
-Convert HTML Entities
-Spinal Tap Case
-Sum All Odd Fibonacci Numbers
-Sum All Primes
-Smallest Common Multiple
-Finders Keepers
-Drop it
-Steamroller
-Binary Agents
-Everything Be True
-Arguments Optional
-
-### Advanced Algorithm Scripting
-Validate US Telephone Numbers
-Symmetric Difference
-Exact Change
-Inventory Update
-No repeats please
-Friendly Date Ranges
-Make a Person
-Map the Debris
-Pairwise
-
-### Advanced Front End Development Projects
-Build a JavaScript Calculator
-Build a Pomodoro Clock
-Build a Tic Tac Toe Game
-Build a Simon Game
-
-### Claim Your Front End Development Certificate
-Claim Your Front End Development Certificate
-=======
->>>>>>> adding-contents
