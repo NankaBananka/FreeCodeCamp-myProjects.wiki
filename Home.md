@@ -66,3 +66,36 @@ All solutions and comments to the code are mine, so they can be not the best or 
 1. Use Abbreviated Hex Code Complete
 1. Use RGB values to Color Elements Complete
 1. Use RGB to Mix Colors Complete
+
+### Responsive Design with Bootstrap
+1. Use Responsive Design with Bootstrap Fluid Containers Complete
+1. Make Images Mobile Responsive Complete
+1. Center Text with Bootstrap Complete
+1. Create a Bootstrap Button Complete
+1. Create a Block Element Bootstrap Button Complete
+1. Taste the Bootstrap Button Color Rainbow Complete
+1. Call out Optional Actions with Button Info Complete
+1. Warn your Users of a Dangerous Action Complete
+1. Use the Bootstrap Grid to Put Elements Side By Side Complete
+1. Ditch Custom CSS for Bootstrap Complete
+1. Use Spans for Inline Elements Complete
+1. Create a Custom Heading Complete
+1. Add Font Awesome Icons to our Buttons Complete
+1. Add Font Awesome Icons to all of our Buttons Complete
+1. Responsively Style Radio Buttons Complete
+1. Responsively Style Checkboxes Complete
+1. Style Text Inputs as Form Controls Complete
+1. Line up Form Elements Responsively with Bootstrap Complete
+1. Create a Bootstrap Headline Complete
+1. House our page within a Bootstrap Container Fluid Div Complete
+1. Create a Bootstrap Row Complete
+1. Split your Bootstrap Row Complete
+1. Create Bootstrap Wells Complete
+1. Add Elements within your Bootstrap Wells Complete
+1. Apply the Default Bootstrap Button Style Complete
+1. Create a Class to Target with jQuery Selectors Complete
+1. Add ID Attributes to Bootstrap Elements Complete
+1. Label Bootstrap Wells Complete
+1. Give Each Element a Unique ID Complete
+1. Label Bootstrap Buttons Complete
+1. Use Comments to Clarify Code Complete
