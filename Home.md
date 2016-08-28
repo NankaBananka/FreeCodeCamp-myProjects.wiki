@@ -267,61 +267,61 @@ All solutions and comments to the code are mine, so they can be not the best or 
 1. Caesars Cipher
 
 ### JSON APIs and Ajax
-Trigger Click Events with jQuery
-Change Text with Click Events
-Get JSON with the jQuery getJSON Method
-Convert JSON Data to HTML
-Render Images from Data Sources
-Prefilter JSON
-Get Geo-location Data
-Get Geo-location Data
+1. Trigger Click Events with jQuery
+1. Change Text with Click Events
+1. Get JSON with the jQuery getJSON Method
+1. Convert JSON Data to HTML
+1. Render Images from Data Sources
+1. Prefilter JSON
+1. Get Geo-location Data
+1. Get Geo-location Data
 
 ### Intermediate Front End Development Projects
-Build a Random Quote Machine
-Show the Local Weather
-Build a Wikipedia Viewer
-Use the Twitch.tv JSON API
+1. Build a Random Quote Machine
+1. Show the Local Weather
+1. Build a Wikipedia Viewer
+1. Use the Twitch.tv JSON API
 
 ### Intermediate Algorithm Scripting
-Sum All Numbers in a Range
-Diff Two Arrays
-Roman Numeral Converter
-Wherefore art thou
-Search and Replace
-Pig Latin
-DNA Pairing
-Missing letters
-Boo who
-Sorted Union
-Convert HTML Entities
-Spinal Tap Case
-Sum All Odd Fibonacci Numbers
-Sum All Primes
-Smallest Common Multiple
-Finders Keepers
-Drop it
-Steamroller
-Binary Agents
-Everything Be True
-Arguments Optional
+1. Sum All Numbers in a Range
+1. Diff Two Arrays
+1. Roman Numeral Converter
+1. Wherefore art thou
+1. Search and Replace
+1. Pig Latin
+1. DNA Pairing
+1. Missing letters
+1. Boo who
+1. Sorted Union
+1. Convert HTML Entities
+1. Spinal Tap Case
+1. Sum All Odd Fibonacci Numbers
+1. Sum All Primes
+1. Smallest Common Multiple
+1. Finders Keepers
+1. Drop it
+1. Steamroller
+1. Binary Agents
+1. Everything Be True
+1. Arguments Optional
 
 ### Advanced Algorithm Scripting
-Validate US Telephone Number
-Symmetric Difference
-Exact Change
-Inventory Update
-No repeats please
-Friendly Date Ranges
-Make a Person
-Map the Debris
-Pairwise
+1. Validate US Telephone Number
+1. Symmetric Difference
+1. Exact Change
+1. Inventory Update
+1. No repeats please
+1. Friendly Date Ranges
+1. Make a Person
+1. Map the Debris
+1. Pairwise
 
 ### Advanced Front End Development Projects
-Build a JavaScript Calculator
-Build a Pomodoro Clock
-Build a Tic Tac Toe Game
-Build a Simon Game
+1. Build a JavaScript Calculator
+1. Build a Pomodoro Clock
+1. Build a Tic Tac Toe Game
+1. Build a Simon Game
 
 ### Claim Your Front End Development Certificate
-Claim Your Front End Development Certificate
+1. Claim Your Front End Development Certificate
 >>>>>>> adding-contents
