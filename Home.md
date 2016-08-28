@@ -324,3 +324,4 @@ Build a Simon Game
 
 ### Claim Your Front End Development Certificate
 Claim Your Front End Development Certificate
+>>>>>>> adding-contents
