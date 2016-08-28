@@ -125,50 +125,50 @@ All solutions and comments to the code are mine, so they can be not the best or 
 1. Get Set for our Front End Development Projects Complete
 1. Build a Tribute Page Complete
 1. Build a Personal Portfolio Webpage
-### Basic JavaScript
 
-Comment your JavaScript Code Complete
-Declare JavaScript Variables Complete
-Storing Values with the Assignment Operator Complete
-Initializing Variables with the Assignment Operator Complete
-Understanding Uninitialized Variables Complete
-Understanding Case Sensitivity in Variables Complete
-Add Two Numbers with JavaScript Complete
-Subtract One Number from Another with JavaScript Complete
-Multiply Two Numbers with JavaScript Complete
-Divide One Number by Another with JavaScript Complete
-Increment a Number with JavaScript Complete
-Decrement a Number with JavaScript Complete
-Create Decimal Numbers with JavaScript Complete
-Multiply Two Decimals with JavaScript Complete
-Divide one Decimal by Another with JavaScript Complete
-Finding a Remainder in JavaScript Complete
-Compound Assignment With Augmented Addition Complete
-Compound Assignment With Augmented Subtraction Complete
-Compound Assignment With Augmented Multiplication Complete
-Compound Assignment With Augmented Division Complete
-Convert Celsius to Fahrenheit Complete
-Declare String Variables Complete
-Escaping Literal Quotes in Strings Complete
-Quoting Strings with Single Quotes Complete
-Escape Sequences in Strings Complete
-Concatenating Strings with Plus Operator Complete
-Concatenating Strings with the Plus Equals Operator Complete
-Constructing Strings with Variables Complete
-Appending Variables to Strings Complete
-Find the Length of a String Complete
-Use Bracket Notation to Find the First Character in a String Complete
-Understand String Immutability Complete
-Use Bracket Notation to Find the Nth Character in a String Complete
-Use Bracket Notation to Find the Last Character in a String Complete
-Use Bracket Notation to Find the Nth-to-Last Character in a String Complete
-Word Blanks Complete
-Store Multiple Values in one Variable using JavaScript Arrays Complete
-Nest one Array within Another Array Complete
-Access Array Data with Indexes Complete
-Modify Array Data With Indexes Complete
-Access Multi-Dimensional Arrays With Indexes Complete
-Manipulate Arrays With push() Complete
+### Basic JavaScript
+1. Comment your JavaScript Code Complete
+1. Declare JavaScript Variables Complete
+1. Storing Values with the Assignment Operator Complete
+1. Initializing Variables with the Assignment Operator Complete
+1. Understanding Uninitialized Variables Complete
+1. Understanding Case Sensitivity in Variables Complete
+1. Add Two Numbers with JavaScript Complete
+1. Subtract One Number from Another with JavaScript Complete
+1. Multiply Two Numbers with JavaScript Complete
+1. Divide One Number by Another with JavaScript Complete
+1. Increment a Number with JavaScript Complete
+1. Decrement a Number with JavaScript Complete
+1. Create Decimal Numbers with JavaScript Complete
+1. Multiply Two Decimals with JavaScript Complete
+1. Divide one Decimal by Another with JavaScript Complete
+1. Finding a Remainder in JavaScript Complete
+1. Compound Assignment With Augmented Addition Complete
+1. Compound Assignment With Augmented Subtraction Complete
+1. Compound Assignment With Augmented Multiplication Complete
+1. Compound Assignment With Augmented Division Complete
+1. Convert Celsius to Fahrenheit Complete
+1. Declare String Variables Complete
+1. Escaping Literal Quotes in Strings Complete
+1. Quoting Strings with Single Quotes Complete
+1. Escape Sequences in Strings Complete
+1. Concatenating Strings with Plus Operator Complete
+1. Concatenating Strings with the Plus Equals Operator Complete
+1. Constructing Strings with Variables Complete
+1. Appending Variables to Strings Complete
+1. Find the Length of a String Complete
+1. Use Bracket Notation to Find the First Character in a String Complete
+1. Understand String Immutability Complete
+1. Use Bracket Notation to Find the Nth Character in a String Complete
+1. Use Bracket Notation to Find the Last Character in a String Complete
+1. Use Bracket Notation to Find the Nth-to-Last Character in a String Complete
+1. Word Blanks Complete
+1. Store Multiple Values in one Variable using JavaScript Arrays Complete
+1. Nest one Array within Another Array Complete
+1. Access Array Data with Indexes Complete
+1. Modify Array Data With Indexes Complete
+1. Access Multi-Dimensional Arrays With Indexes Complete
+1. Manipulate Arrays With push() Complete
 Manipulate Arrays With pop() Complete
 Manipulate Arrays With shift() Complete
 Manipulate Arrays With unshift() Complete
