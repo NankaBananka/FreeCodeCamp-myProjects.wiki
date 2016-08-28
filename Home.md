@@ -101,6 +101,7 @@ All solutions and comments to the code are mine, so they can be not the best or 
 1. Use Comments to Clarify Code Complete
 
 ### jQuery
+<<<<<<< HEAD
 1. Learn how Script Tags and Document Ready Work Complete
 1. Target HTML Elements with Selectors Using jQuery Complete
 1. Target Elements by Class Using jQuery Complete
@@ -324,3 +325,23 @@ Build a Simon Game
 
 ### Claim Your Front End Development Certificate
 Claim Your Front End Development Certificate
+=======
+1. Learn how Script Tags and Document Ready Work Complete   *
+1. Target HTML Elements with Selectors Using jQuery Complete   *
+1. Target Elements by Class Using jQuery Complete   *
+1. Target Elements by ID Using jQuery Complete   *
+1. Delete your jQuery Functions Complete   *
+1. Target the same element with multiple jQuery Selectors Complete   *
+1. Remove Classes from an element with jQuery Complete   *
+1. Change the CSS of an Element Using jQuery Complete   *
+1. Disable an Element Using jQuery Complete   *
+1. Change Text Inside an Element Using jQuery Complete   *
+1. Remove an Element Using jQuery Complete   *
+1. Use appendTo to Move Elements with jQuery Complete   *
+1. Clone an Element Using jQuery Complete   *
+1. Target the Parent of an Element Using jQuery Complete   *
+1. Target the Children of an Element Using jQuery Complete   *
+1. Target a Specific Child of an Element Using jQuery Complete   *
+1. Target Even Numbered Elements Using jQuery Complete   *
+1. Use jQuery to Modify the Entire Page Complete   *
+>>>>>>> master
