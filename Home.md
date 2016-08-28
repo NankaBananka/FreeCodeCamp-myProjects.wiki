@@ -324,4 +324,3 @@ All solutions and comments to the code are mine, so they can be not the best or 
 
 ### Claim Your Front End Development Certificate
 1. Claim Your Front End Development Certificate
->>>>>>> adding-contents
