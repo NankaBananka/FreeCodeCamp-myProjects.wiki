@@ -9,10 +9,12 @@ Try creating each type of comment.
 <br>
 
 **Solution**
-<br>Use ``// `` for inline comment and ``/*   */`` for multiline comment:
-<br>``//This is inline comment``
-<br>``/*This is
-multiline comment*/`` 
+<br>Use ```// ``` for inline comment and ```/*   */``` for multiline comment:
+
+<br>```//This is inline comment```
+
+<br>```/*This is```
+<br>```multiline comment*/```
 
 __Theory__
 
@@ -1164,4 +1166,3 @@ __Theory__
 <br>````
 
 __Theory__
-
