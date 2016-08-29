@@ -12,7 +12,8 @@ Try creating each type of comment.
 <br>Use ``// `` for inline comment and ``/*   */`` for multiline comment:
 <br>``//This is inline comment``
 <br>``/*This is
-\<br>multiline comment*/`` 
+
+multiline comment*/`` 
 
 __Theory__
 
