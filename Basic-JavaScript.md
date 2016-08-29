@@ -1,37 +1,57 @@
 # Basic JavaScript challenges
 
 ## Comment your JavaScript Code Complete
-**Task**
-<br>There are two ways to write comments in JavaScript:
-- Using ```//``` will tell JavaScript to ignore the remainder of the text on the current line
-- You can make a multi-line comment beginning with ```/*``` and ending with ```*/```
-Try creating each type of comment.
+**Task**  
+Try creating two types of comment.
 <br>
 
-**Solution**
-<br>Use ```// ``` for inline comment and ```/*   */``` for multiline comment:
+**Solution**  
+Use ```// ``` for inline comment and ```/*   */``` for multiline comment:
 
 - ```//This is inline comment```  
 - ```/*This is```  
 ```multiline comment*/```
 
-__Theory__
-
+__Theory__  
+There are two ways to write comments in JavaScript:
+- Using ```//``` will tell JavaScript to ignore the remainder of the text on the current line
+- You can make a multi-line comment beginning with ```/*``` and ending with ```*/```
 
 
 ***
 
 
 ## Declare JavaScript Variables Complete
-**Task**
-<br>
-<br>````
+**Task**  
+Use the ```var``` keyword to create a variable called ```myName```.
 
-**Solution**
-<br>
-<br>````
+You are given variable ```var ourName;```
 
-__Theory__
+**Solution**  
+Just change name of the variable:
+
+``var myName;``
+
+__Theory__  
+In computer science, data is anything that is meaningful to the computer. JavaScript provides seven different data types which are:
+- _undefined_
+- _null_
+- _boolean_
+- _string_
+- _symbol_
+- _number_
+- _object_
+
+For example, computers distinguish between numbers, such as the _number_ ```12```, and _strings_, such as ```"12"```, ```"dog"```, or ```"123 cats"```, which are collections of characters. Computers can perform mathematical operations on a _number_, but not on a _string_.
+
+_Variables_ allow computers to store and manipulate data in a dynamic fashion. They do this by using a "label" to point to the data rather than using the data itself. Any of the seven data types may be stored in a variable.  
+_Variables_ are similar to the x and y variables you use in mathematics, which means they're a simple name to represent the data we want to refer to. Computer variables differ from mathematical variables in that they can store different values at different times.
+
+We tell JavaScript to create or declare a variable by putting the keyword var in front of it, like so:  
+```var ourName;```  
+creates a _variable_ called ```ourName```. In JavaScript we end statements with semicolons.
+
+**_Variable_ names can be made up of numbers, letters, and $ or _, but may not contain spaces or start with a number.**
 
 ## Storing Values with the Assignment Operator Complete
 **Task**
