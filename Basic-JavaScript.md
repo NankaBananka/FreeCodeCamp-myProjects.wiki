@@ -3,18 +3,17 @@
 ## Comment your JavaScript Code Complete
 **Task**
 <br>There are two ways to write comments in JavaScript:
-- Using // will tell JavaScript to ignore the remainder of the text on the current line
-- You can make a multi-line comment beginning with /* and ending with */
+- Using ```//``` will tell JavaScript to ignore the remainder of the text on the current line
+- You can make a multi-line comment beginning with ```/*``` and ending with ```*/```
 Try creating each type of comment.
 <br>
 
 **Solution**
 <br>Use ```// ``` for inline comment and ```/*   */``` for multiline comment:
 
-<br>```//This is inline comment```
-
-<br>```/*This is```
-<br>```multiline comment*/```
+- ```//This is inline comment```  
+- ```/*This is```  
+```multiline comment*/```
 
 __Theory__
 
